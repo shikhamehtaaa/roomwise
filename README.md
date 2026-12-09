@@ -12,7 +12,7 @@ Every task starts from a newly loaded page. These are the default values the for
 |---|---|---|
 | Room | Width / Length / Ceiling| 10 ft / 10 ft / 12 ft |
 | Door | Wall / From corner / Width | south / 6 in / 32 in |
-| Window | Room has a window | checked |
+| Window | Room has a window | Box is checked |
 | | Wall / From corner / Width / Sill height | north / 36 in / 48 in / 30 in |
 | What do you want? | Selected | Sofa, Coffee table, TV stand, TV, Rug |
 | | Not selected | Armchair, Ottoman, Side table, Bookshelf, Floor lamp, Table lamp, Wall art |
