@@ -1,14 +1,12 @@
 # RoomWise: A Room Layout Agent
 
-RoomWise allows users to input their preferences and existing furniture and outputs a feasible and sensible floor plan, complete with a shopping list and any additional warnings. Specifically, users can input room dimensions, existing items, desired furniture items, budget, style, and any additional notes. We have a designer agent search an IKEA catalog of over 3,100 items to find the best matches via hybrid search, programmatically test out placements for each piece on a floor plan, and verify the layout with a deterministic fit checker that tests for overlaps, blocked doors, and logical spacing. We pass the draft plan to a formatter agent to adjust the format and double check the feasibility of the plan with an output guardrail. The agentic flow loops if the plan is rejected while accounting for time constraints to ensure that
-
-RoomWise plans a furnished room layout that takes in user preferences to suggest and arrange furniture in a feasible plan. You input your room's size, furniture you already own, desired furniture items, style, and a budget. A designer agent searches an IKEA furniture catalog to find the best matches, programmatically tests out placements for each piece on a floor plan, and verifies the layout with a deterministic fit checker that tests for overlaps, blocked doors, and logical spacing. Every plan is re-checked by an output guardrail before you see it, and rejected plans are sent back to the agent to fix. You receive a floor plan image, a shopping list with links and estimated prices, and any warnings to keep in mind.
+RoomWise allows users to input their preferences and existing furniture and outputs a feasible and sensible floor plan, complete with a shopping list and any additional warnings. Specifically, users can input room dimensions, existing items, desired furniture items, budget, style, and any additional notes. We have a designer agent search an IKEA catalog of over 3,100 items to find the best matches via hybrid search, programmatically test out placements for each piece on a floor plan, and verify the layout with a deterministic fit checker that tests for overlaps, blocked doors, and logical spacing. We pass the draft plan to a formatter agent to adjust the format and double check the feasibility of the plan with an output guardrail. The agentic flow loops if the plan is rejected while accounting for time constraints to further ensure the quality and timeliness of the output, containing a floor plan image, shopping list, and any warnings to heed.
 
 **Deployed agent:** https://roomwise-git-28381558149.europe-west1.run.app
 
 ### Default inputs
 
-Every task starts from a freshly loaded page. These are the values the form starts with:
+Every task starts from a newly loaded page. These are the default values the form starts with:
 
 | Section | Field | Default |
 |---|---|---|
